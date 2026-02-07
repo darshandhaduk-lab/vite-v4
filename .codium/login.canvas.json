@@ -1,0 +1,59 @@
+{
+  "shapes": [
+    {
+      "id": "1770454137876-2b2ddacb507c88",
+      "type": "rect",
+      "attrs": {
+        "x": 250,
+        "y": 150,
+        "width": 200,
+        "height": 100,
+        "fill": "#ffffff",
+        "stroke": "#e5e7eb",
+        "strokeWidth": 1,
+        "cornerRadius": 8,
+        "draggable": true
+      }
+    },
+    {
+      "id": "1770454142203-6423d699a278f",
+      "type": "text",
+      "subtype": "h1",
+      "attrs": {
+        "x": 597,
+        "y": 189,
+        "text": "Heading 1",
+        "fontSize": 32,
+        "fontStyle": "bold",
+        "fill": "#1a1a2e",
+        "draggable": true
+      }
+    }
+  ],
+  "frameConfig": {
+    "x": 200,
+    "y": 100,
+    "width": 1920,
+    "height": 1009,
+    "backgroundColor": null,
+    "margins": {
+      "top": 45,
+      "bottom": 45,
+      "left": 35,
+      "right": 35
+    },
+    "alignment": {
+      "top": "auto",
+      "right": "auto",
+      "bottom": "auto",
+      "left": "auto"
+    },
+    "contentAlignment": {
+      "horizontal": "center",
+      "vertical": "center"
+    },
+    "showInAddElementPanel": false
+  },
+  "boardName": "login",
+  "lastSaved": "2026-02-07T08:49:05.558Z"
+}
